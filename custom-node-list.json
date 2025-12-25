@@ -39821,3 +39821,24 @@
         }
     ]
 }
+,
+{
+    "author": "loobayn",
+    "title": "ComfyUI Feishu Table Integration",
+    "reference": "https://github.com/loobayn/comfyui-feishu-table",
+    "files": [
+        "https://github.com/loobayn/comfyui-feishu-table"
+    ],
+    "install_type": "git-clone",
+    "description": "ComfyUI integration plugin for Feishu (Lark) multi-dimensional tables. Supports reading, writing, uploading images and fetching data from Feishu tables. Includes table reading, data writing, attachment upload, image fetching and configuration management nodes.",
+    "nodename_pattern": "Feishu",
+    "tags": [
+        "feishu",
+        "lark",
+        "table",
+        "database",
+        "api",
+        "integration",
+        "bytedance"
+    ]
+}
